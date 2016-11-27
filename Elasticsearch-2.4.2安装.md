@@ -1,4 +1,4 @@
-# elasticsearch 2.4.2安装
+# Elasticsearch 2.4.2安装
 
 1. 安装jdk1.7或jdk1.8
 2. 下载安装包   
